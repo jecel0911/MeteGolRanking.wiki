@@ -9,6 +9,7 @@ Se entiende que un catalogo, debe poder agregar, modificar y eliminar la informa
 1. Catálogo parámetros.
 1. Catálogo jugadores.
 1. Catálogo torneos.
+1. Catálogo usuarios
 
 ### Flujo de operación:
 
@@ -23,6 +24,8 @@ Se entiende que un catalogo, debe poder agregar, modificar y eliminar la informa
 * Cuando termina el torneo, se debe calcular los puntos a asignar de acuerdo a los parámetros.
 * Se guarda en un historial la cantidad de puntos pasados y se actualizan los nuevos puntos. 
 * Se genera el nuevo listado de ranking el cual muestra las nuevas posiciones y los puestos que subió o bajo. 
+
+* Los usuarios pueden visitar el sistema e interactuar de acuerdo a los permisos de los mismos.
 
 
  
