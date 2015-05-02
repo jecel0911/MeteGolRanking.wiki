@@ -26,6 +26,7 @@ Se entiende que un catalogo, debe poder agregar, modificar y eliminar la informa
 * Se genera el nuevo listado de ranking el cual muestra las nuevas posiciones y los puestos que subió o bajo. 
 
 * Los usuarios pueden visitar el sistema e interactuar de acuerdo a los permisos de los mismos.
+* Correos informativos a los usuarios. 
 
 
  
