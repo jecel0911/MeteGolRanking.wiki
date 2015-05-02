@@ -1,16 +1,16 @@
-# General
+## General
 Gestionar un sistema de ranking 
 
-Específicos
+## Específicos
 
-Catálogos:
+### Catálogos:
 Se entiende que un catalogo, debe poder agregar, modificar y eliminar la información del mismo. 
 
 1. Catálogo parámetros.
 1. Catálogo jugadores.
 1. Catálogo torneos.
 
-Flujo de operación:
+### Flujo de operación:
 
 * Se crean los parámetros, los cuales contienen los valores para asignar puntos. 
 * Se crean los jugadores y los puntos
