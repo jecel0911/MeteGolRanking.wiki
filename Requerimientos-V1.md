@@ -1,0 +1,33 @@
+# General
+Gestionar un sistema de ranking 
+
+Específicos
+
+Catálogos:
+Se entiende que un catalogo, debe poder agregar, modificar y eliminar la información del mismo. 
+
+1. Catálogo parámetros.
+1. Catálogo jugadores.
+1. Catálogo torneos.
+
+Flujo de operación:
+
+* Se crean los parámetros, los cuales contienen los valores para asignar puntos. 
+* Se crean los jugadores y los puntos
+* Se crea un Torneo.
+* Se solicita crear los grupos de forma automática, toma en cuenta la cantidad de personas por división definida en los parámetros (8), se crean dos grupos usando un random. 
+* Con la información de los grupos se crean automáticamente los partidos por jugar de cada grupo.
+* Se juegan los partidos y se guardan los resultados.
+* Clasifican los primeros dos de cada grupo.
+* Se crea la lógica de las llaves, partidos y el que pasa avanza a la siguiente llave hasta la final.
+* Cuando termina el torneo, se debe calcular los puntos a asignar de acuerdo a los parámetros.
+* Se guarda en un historial la cantidad de puntos pasados y se actualizan los nuevos puntos. 
+* Se genera el nuevo listado de ranking el cual muestra las nuevas posiciones y los puestos que subió o bajo. 
+
+
+ 
+
+
+
+
+
