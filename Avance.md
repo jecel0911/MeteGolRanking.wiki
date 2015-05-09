@@ -1,7 +1,7 @@
 ### Catálogos:
 
 1. []Catálogo parámetros.
-1. [ ] Catálogo jugadores.
+1. [x ] Catálogo jugadores.
 1. Catálogo torneos.
 1. Catálogo usuarios
 1. Catálogo tipos de ingresos y egresos
