@@ -1,6 +1,6 @@
 ### Catálogos:
 
-1. []Catálogo parámetros.
+1. [ ]Catálogo parámetros.
 1. [x] Catálogo jugadores.
 1. Catálogo torneos.
 1. Catálogo usuarios
@@ -9,8 +9,8 @@
 
 ### Flujo de operación:
 
-* Se crean los parámetros, los cuales contienen los valores para asignar puntos. 
-* Se crean los jugadores y los puntos
+* []Se crean los parámetros, los cuales contienen los valores para asignar puntos. 
+* [ ]Se crean los jugadores y los puntos
 * Se crea un Torneo.
 * Se solicita crear los grupos de forma automática, toma en cuenta la cantidad de personas por división definida en los parámetros (8), se crean dos grupos usando un random, solo toma en cuenta los jugadores que ya pagaron. 
 * Con la información de los grupos se crean automáticamente los partidos por jugar de cada grupo.
